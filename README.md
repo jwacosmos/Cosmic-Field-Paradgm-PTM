@@ -8,8 +8,7 @@ markdown
 ## Citatie
 Als je dit project gebruikt, citeer het dan als volgt:
 
-> Zwart, J. *Substrate*. Zenodo. https://doi.org
-
+> Zwart, J. *Substrate*. [Substrate PDF op Zenodo](https://zenodo.org)(10.5281/zenodo.24284356) 
 Of gebruik de volgende BibTeX-code:
 
 ```bibtex
