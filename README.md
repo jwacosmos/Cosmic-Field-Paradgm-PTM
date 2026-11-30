@@ -42,7 +42,7 @@ Depending on your focus, you can consult either of the two overview documents di
 | Feature | Overview 1: Transition Cosmos | Overview 2: Helmholtz & Gravitational Waves |
 | :--- | :--- | :--- |
 | **Document** | [Open Overview 1 op Zenodo](https://zenodo.org) | [Open Overview 2 op Zenodo](https://zenodo.org) |
-| **Zenodo DOI** | [DOI: 10.5281/zenodo.24680806](https://zenodo.org) | [DOI: 10.5281/zenodo.24680309](https://zenodo.org) |
+| **Zenodo DOI** | [DOI: 10.5281/zenodo.24680820](https://zenodo.org) | [DOI: 10.5281/zenodo.24680309](https://zenodo.org) |
 | **Length & Style** | 7 pages — Concise and formula-driven | 14 pages — Extended and conceptually detailed |
 | **Cosmological Focus** | *Transition Steady-State Cosmos* ($M_{40}$ White Radiators & $6+1$ day cycle) | *Eternal Cosmic Flywheel* & the *Ten Universes* |
 | **Black Holes & Astrophysics** | Direct comparison of **Sagittarius A\*** vs. **M87\*** + LIGO ringdown echoes | In-depth mechanics of **CWBH/HWBH**, *M25 Pulsator* & *Primeval Helmholtz Bridge* |
@@ -52,7 +52,7 @@ Depending on your focus, you can consult either of the two overview documents di
 The core synthesis PDFs are hosted on Zenodo, while the modular markdown documents and empirical protocols are available directly in this repository:
 * [`README.md`](./README.md) — Main landing page, overview comparison, and complete bibliography.
 * **Core Synthesis PDFs (Zenodo):**
-  * `overview_transistion_cosmos.pdf` — Version 1: Transition Steady-State overview ([DOI: 10.5281/zenodo.24680806](https://zenodo.org)).
+  * `overview_transistion_cosmos.pdf` — Version 1: Transition Steady-State overview ([DOI: 10.5281/zenodo.24680820](https://zenodo.org)).
   * `overview_helmholtz.pdf` — Version 2: Extended Helmholtz & Gravitational Waves overview ([DOI: 10.5281/zenodo.24680309](https://zenodo.org)).
   * `Publicaties_Cosmic_Field_Physics.pdf` — Standalone bibliography PDF ([DOI: 10.5281/zenodo.24679995](https://zenodo.org)).
 * **Modular Whitepapers & Protocols (GitHub):**
@@ -91,6 +91,6 @@ To provide insight into the synthesis of quantum gravity, cosmological-scale mod
   *Introductory text on standard particle theory and cosmology, the phenomena explained by them, unsatisfactory features of that explanation, and an alternative approach by the Cosmic Field Paradigm which (supposedly) cures those defects.*
 ### 4. Master Overviews & Foundational Historical References
 * **Academic Research Group in Mathematical Physics** (2026). *The Cosmic Field Paradigm (CFP): An Inversion Framework for Transition Steady-State Cosmology, Non-Singular Black Holes, and Mechanical Mass Generation* (Overview 1).  
-  * **Zenodo:** [DOI 10.5281/zenodo.24680806](https://zenodo.org)
+  * **Zenodo:** [DOI 10.5281/zenodo.24680820](https://zenodo.org)
 
 
