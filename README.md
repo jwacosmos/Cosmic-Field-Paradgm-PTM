@@ -3,12 +3,12 @@ markdown
 **An Inversion Framework for Steady-State Cosmology, Non-Singular Black Holes, and Mechanical Mass Generation**
 *Maintained by the Academic Research Group in Mathematical Physics / Stichting Cosmic Field Paradigm (2026)*
 ---
-[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.2428436)
+[DOI: 10.5281/zenodo.24284356](https://zenodo.org)
 
 ## Citatie
 Als je dit project gebruikt, citeer het dan als volgt:
 
-> Zwart, J. *Substrate*. [Substrate PDF op Zenodo](https://zenodo.org/10.5281/zenodo.24284356) 
+> Zwart, J. *Substrate*. [Substrate PDF op Zenodo DOI: 10.5281/zenodo.24284356](https://zenodo.org)
 Of gebruik de volgende BibTeX-code:
 
 ```bibtex
