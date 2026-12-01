@@ -3,14 +3,13 @@ markdown
 **An Inversion Framework for Steady-State Cosmology, Non-Singular Black Holes, and Mechanical Mass Generation**
 *Maintained by the Academic Research Group in Mathematical Physics / Stichting Cosmic Field Paradigm (2026)*
 ---
-[DOI: 10.5281/zenodo.24284356](https://zenodo.org)
+[DOI: 10.5281/zenodo.24284356](https://doi.org)
 
 ## Citatie
 Als je dit project gebruikt, citeer het dan als volgt:
-
 > Zwart, J. *Substrate*. [Substrate PDF op Zenodo DOI: 10.5281/zenodo.24284356](https://zenodo.org)
-Of gebruik de volgende BibTeX-code:
 
+Of gebruik de volgende BibTeX-code:
 ```bibtex
 @software{zwart_substrate,
   author       = {Zwart, Janwillem},
@@ -20,6 +19,7 @@ Of gebruik de volgende BibTeX-code:
   url          = {https://doi.org}
 }
 ```
+
 
 # The Cosmic Field Paradigm (CFP) & Perpetual Triplet Model (PTM)
 **An Inversion Framework for Steady-State Cosmology, Non-Singular Black Holes, and Mechanical Mass Generation**
