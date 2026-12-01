@@ -53,7 +53,7 @@ The core synthesis PDFs are hosted on Zenodo, while the modular markdown documen
 * **Core Synthesis PDFs (Zenodo):**
   * `overview_transistion_cosmos.pdf` — Version 1: Transition Steady-State overview ([DOI: 10.5281/zenodo.24680820](https://zenodo.org/records/24680820)).
   * `overview_helmholtz.pdf` — Version 2: Extended Helmholtz & Gravitational Waves overview ([DOI: 10.5281/zenodo.24680309](https://zenodo.org/records/24680309)).
-  * `Publicaties_Cosmic_Field_Physics.pdf` — Standalone bibliography PDF ([DOI: 10.5281/zenodo.24679995](https://doi.org)).
+  * `Publicaties_Cosmic_Field_Physics.pdf` — Standalone bibliography PDF ([DOI: 10.5281/zenodo.24679995](https://zenodo.org/records/24679995)).
 * **Modular Whitepapers & Protocols (GitHub):**
   * [`01_The_Substrate.md`](./01_The_Substrate.md) — Microscopic pseudo-vector cells, Sakharov induction, quark stacking ($1728\,m_e$), and the Higgs-2 limit.
   * [`02_The_Dynamics.md`](./02_The_Dynamics.md) — The 3:2 triple rigid rotor, the 11-year solar magnetic precession, and the scale-invariant **77-Joule Constant**.
