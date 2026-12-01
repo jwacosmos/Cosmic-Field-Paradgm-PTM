@@ -3,7 +3,7 @@ markdown
 **An Inversion Framework for Steady-State Cosmology, Non-Singular Black Holes, and Mechanical Mass Generation**
 *Maintained by the Academic Research Group in Mathematical Physics / Stichting Cosmic Field Paradigm (2026)*
 ---
-[DOI: 10.5281/zenodo.24284356](https://doi.org)
+https://github.com/jwacosmos/Cosmic-Field-Paradgm-PTM/commit/8fd9c0d3ce910096cc1f330c2410f9d33bd7fca1#diff-b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5R6
 
 ## Citatie
 Als je dit project gebruikt, citeer het dan als volgt:
